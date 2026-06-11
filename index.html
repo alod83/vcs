@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Civic Data Storytelling Supplementary Material</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <p class="eyebrow">Supplementary Material</p>
+          <h1>Civic Data Storytelling</h1>
+          <p class="brand-copy">
+            Facts, generated stories, computed metrics, and notebook code in one navigable website.
+          </p>
+        </div>
+
+        <nav class="nav-links">
+          <a class="active" href="./index.html">Home</a>
+          <a href="./facts.html">Data Facts</a>
+          <a href="./stories.html">Stories</a>
+          <a href="./metrics.html">Metrics</a>
+          <a href="./code.html">Code</a>
+        </nav>
+
+        <div class="sidebar-note">
+          <p class="note-title">Data source</p>
+          <p class="note-copy">
+            The content is generated from the CSV files and notebooks stored in this project.
+          </p>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Interactive Archive</p>
+            <h2>Explore the supplementary material by section, profile, topic, and metric.</h2>
+          </div>
+          <div class="hero-stats" id="hero-stats"></div>
+        </section>
+        <section class="content-section">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Sections</p>
+              <h3>Browse the material</h3>
+            </div>
+          </div>
+          <div class="section-summary">
+            Use the menu or the cards below to jump to the section you need.
+          </div>
+          <div class="card-grid">
+            <a class="nav-card" href="./facts.html">
+              <p class="eyebrow">Section 01</p>
+              <h4>Data Facts</h4>
+              <p>Browse all source facts and filter them by topic.</p>
+            </a>
+            <a class="nav-card" href="./stories.html">
+              <p class="eyebrow">Section 02</p>
+              <h4>Stories</h4>
+              <p>Navigate generated stories by vulnerability profile and fact.</p>
+            </a>
+            <a class="nav-card" href="./metrics.html">
+              <p class="eyebrow">Section 03</p>
+              <h4>Metrics</h4>
+              <p>Inspect summaries, tests, perturbation results, and sensitivity outputs.</p>
+            </a>
+            <a class="nav-card" href="./code.html">
+              <p class="eyebrow">Section 04</p>
+              <h4>Code</h4>
+              <p>Open the notebook code organized by notebook and cell.</p>
+            </a>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./data/site-data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

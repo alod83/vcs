@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Data Facts · Civic Data Storytelling Supplementary Material</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <p class="eyebrow">Supplementary Material</p>
+          <h1>Civic Data Storytelling</h1>
+          <p class="brand-copy">Interactive supplementary website for facts, stories, metrics, and code.</p>
+        </div>
+        <nav class="nav-links">
+          <a href="./index.html">Home</a>
+          <a class="active" href="./facts.html">Data Facts</a>
+          <a href="./stories.html">Stories</a>
+          <a href="./metrics.html">Metrics</a>
+          <a href="./code.html">Code</a>
+        </nav>
+      </aside>
+      <main class="main-content">
+        <section class="content-section">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Downloads</p>
+              <h3>Fact Dataset</h3>
+            </div>
+          </div>
+          <div class="section-summary">Download the CSV file used for the facts section.</div>
+          <div id="facts-downloads" class="card-grid"></div>
+        </section>
+        <section class="content-section">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Section 01</p>
+              <h3>Data Facts</h3>
+            </div>
+            <div class="section-controls">
+              <label class="control">
+                <span>Topic</span>
+                <select id="facts-topic-select"></select>
+              </label>
+            </div>
+          </div>
+          <div id="facts-summary" class="section-summary"></div>
+          <div id="facts-list" class="card-grid"></div>
+        </section>
+      </main>
+    </div>
+    <script src="./data/site-data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
